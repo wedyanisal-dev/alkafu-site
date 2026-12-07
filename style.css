@@ -1,18 +1,18 @@
 @font-face {
   font-family: "Thmanyah Sans";
-  src: local("thmanyah sans Regular"), local("thmanyahsans-Regular");
+  src: local("thmanyah sans Regular"), local("thmanyahsans-Regular"), url("fonts/thmanyah-sans-Regular.woff2") format("woff2");
   font-weight: 400;
   font-display: swap;
 }
 @font-face {
   font-family: "Thmanyah Sans";
-  src: local("thmanyah sans Bold"), local("thmanyahsans-Bold");
+  src: local("thmanyah sans Bold"), local("thmanyahsans-Bold"), url("fonts/thmanyah-sans-Bold.woff2") format("woff2");
   font-weight: 700;
   font-display: swap;
 }
 @font-face {
   font-family: "Thmanyah Display";
-  src: local("thmanyah serif display Bold"), local("thmanyahserifdisplay-Bold");
+  src: local("thmanyah serif display Bold"), local("thmanyahserifdisplay-Bold"), url("fonts/thmanyah-serif-display-Bold.woff2") format("woff2");
   font-weight: 700;
   font-display: swap;
 }
@@ -213,3 +213,22 @@ details > p, .details-body { padding-block-end: .9rem; }
   html { scroll-behavior: auto; }
   .button { transition: none; }
 }
+
+/* round 2026-12: chooser, comparison, GO, add-ons */
+.h1-sub { color: var(--forest); font-family: var(--sans); font-size: .5em; white-space: nowrap; }
+.choice { display: grid; gap: .3rem; text-decoration: none; border-width: 2px; transition: border-color .18s, background-color .18s; }
+.choice:hover { border-color: var(--forest); background: #fff; }
+.choice strong { font: 700 clamp(1.7rem, 3.4vw, 2.4rem)/1.25 var(--display); }
+.choice > span:last-child { color: var(--muted); }
+.soon { display: inline-block; padding: .05rem .5rem; border-radius: 99px; background: var(--leaf); color: var(--ink); font: 700 .8rem/1.6 var(--sans); vertical-align: middle; }
+.compare-wrap { margin-block-start: 1.6rem; overflow-x: auto; }
+.compare { inline-size: 100%; border-collapse: collapse; background: var(--cream); border: 1px solid var(--line); border-radius: 7px; }
+.compare caption { text-align: start; font-weight: 700; margin-block-end: .5rem; }
+.compare th, .compare td { padding: .6rem .8rem; text-align: start; border-block-end: 1px solid var(--line); vertical-align: top; }
+.compare tbody th { color: var(--muted); font-weight: 700; white-space: nowrap; }
+.compare tbody tr:last-child > * { border-block-end: 0; }
+.go-panel { background: #3a3226; }
+.go-note { color: #e0e7d7; }
+.abroad { margin-block-start: 1rem; }
+.go-later { margin-block-start: 1rem; }
+@media (max-width: 43rem) { .compare th, .compare td { padding: .5rem; font-size: .92rem; } }
