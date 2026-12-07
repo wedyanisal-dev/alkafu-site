@@ -232,3 +232,5 @@ details > p, .details-body { padding-block-end: .9rem; }
 .abroad { margin-block-start: 1rem; }
 .go-later { margin-block-start: 1rem; }
 @media (max-width: 43rem) { .compare th, .compare td { padding: .5rem; font-size: .92rem; } }
+.go-download { margin-block-start: 1rem; }
+.go-download .button { margin-block-start: .9rem; }
