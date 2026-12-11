@@ -3,298 +3,135 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="الكفو لشاشة السيارة: الكفو Pro لسيارات GAC GS8 والكفو GO لأي شاشة أندرويد. المزايا والإضافات والأسعار وطريقة الدفع.">
+  <meta name="description" content="الكفو لشاشة السيارة: الكفو Pro لسيارات GAC GS8 والكفو GO لأي شاشة أندرويد. اختر سيارتك وتعرّف على التطبيق المناسب لها.">
   <meta name="theme-color" content="#f6f2e8">
-  <title>الكفو · Pro و GO</title>
+  <title>الكفو · لشاشة سيارتك</title>
   <link rel="icon" href="img/logo.png">
   <link rel="stylesheet" href="style.css">
   <script src="site.js" defer></script>
 </head>
-<body id="top">
+<body id="top" data-page="home">
   <a class="skip" href="#main">انتقل للمحتوى</a>
   <header class="topbar">
     <div class="wrap header">
-      <a class="brand" href="#top"><img src="img/logo.png" width="40" height="40" alt=""><span>الكفو <bdi>OS</bdi></span></a>
+      <a class="brand" href="index.html" aria-current="page"><img src="img/logo.png" width="40" height="40" alt=""><span>الكفو</span></a>
       <nav aria-label="التنقل الرئيسي">
-        <a href="#choose">وش سيارتك؟</a>
-        <a href="#pro">الكفو <bdi>Pro</bdi></a>
-        <a href="#go">الكفو <bdi>GO</bdi></a>
-        <a href="#addons">الإضافات</a>
-                <a href="#help">المساعدة</a>
+        <a href="pro.html">الكفو <bdi>Pro</bdi></a>
+        <a href="go.html">الكفو <bdi>GO</bdi></a>
+        <a href="addons.html">الإضافات</a>
+        <a href="buy.html">الدفع والتفعيل</a>
+        <a href="help.html">المساعدة</a>
       </nav>
-      <a class="button small primary nav-download" href="#download">حمّل التطبيق <span aria-hidden="true">↓</span></a>
+      <a class="button small primary" href="#choose">اختر سيارتك <span aria-hidden="true">↓</span></a>
     </div>
   </header>
+
   <main id="main">
     <section class="wrap hero" aria-labelledby="hero-title">
       <div class="hero-intro">
+        <p class="eyebrow">تطبيقان، كل واحد مصمّم لشاشة سيارتك</p>
         <h1 id="hero-title">الكفو<br><span class="h1-sub">لشاشة سيارتك</span></h1>
-        <p class="hero-copy">أكثر من مجرد <bdi>Launcher</bdi></p>
+        <p class="hero-copy">أكثر من مجرد <bdi>Launcher</bdi> — مواقيت الصلاة والأذان، القرآن الكريم، الخرائط بدون نت، والمشغّل في واجهة عربية مصمّمة للقيادة.</p>
         <div class="actions">
-          <a class="button primary" href="#choose">وش سيارتك؟ <span aria-hidden="true">↓</span></a>
-          <a class="button secondary hero-link" href="#features">شوف واجهة التطبيق <span aria-hidden="true">←</span></a>
+          <a class="button primary" href="pro.html">سيارتي <bdi>GAC GS8</bdi> <span aria-hidden="true">←</span></a>
+          <a class="button go-primary" href="go.html">سيارة ثانية (شاشة أندرويد) <span aria-hidden="true">←</span></a>
         </div>
       </div>
       <figure class="hero-art">
         <div class="display"><img src="img/home.png" width="1280" height="720" alt="واجهة الكفو على شاشة السيارة، تعرض مواقيت الصلاة والساعة والقرآن وأدوات المكيف" fetchpriority="high"></div>
-        <figcaption>الشاشة الرئيسية في الكفو</figcaption>
+        <figcaption>الكفو على شاشة السيارة</figcaption>
       </figure>
     </section>
 
     <section class="section tinted" id="choose" aria-labelledby="choose-title">
       <div class="wrap">
-        <div class="section-head"><h2 id="choose-title">وش سيارتك؟</h2><p>اختر سيارتك ونوريك التطبيق المناسب لها.</p></div>
-        <div class="install-grid chooser">
-          <a class="panel choice" href="#pro">
-            <span class="eyebrow"><bdi>GAC GS8</bdi></span>
+        <div class="section-head">
+          <h2 id="choose-title">وش سيارتك؟</h2>
+          <p>اختر سيارتك عشان تفتح صفحتها الخاصة بالمزايا والصور والتحميل بدون تشتيت.</p>
+        </div>
+        <div class="install-grid">
+          <a class="panel choice" href="pro.html">
+            <span class="eyebrow"><bdi>GAC GS8</bdi> (٢٠٢٣ فأحدث)</span>
             <strong>الكفو <bdi>Pro</bdi></strong>
-            <span>لشاشة <bdi>GS8</bdi> الأصلية فقط، ٩٩ ريال مرة وحدة</span>
+            <span class="choice-desc">مصمّم لشاشة <bdi>GAC GS8</bdi> الأصلية مع تحكم بالمكيّف ووظائف السيارة، والتطبيق الأساسي مجاني.</span>
+            <span class="choice-price">٩٩ ريال مرة وحدة لكل سيارة</span>
+            <span class="choice-cta">ادخل صفحة الكفو <bdi>Pro</bdi> ←</span>
           </a>
-          <a class="panel choice" href="#go">
-            <span class="eyebrow">سيارة ثانية</span>
+          <a class="panel choice choice-go" href="go.html">
+            <span class="eyebrow">أي سيارة فيها شاشة أندرويد</span>
             <strong>الكفو <bdi>GO</bdi> <small class="soon">جديد</small></strong>
-            <span>لأي شاشة أندرويد، ٧٩ ريال مرة وحدة</span>
+            <span class="choice-desc">لأي شاشة أندرويد ٩ فأحدث (٦٤ بت)، مع أربع واجهات وخرائط بدون نت وتجربة ٧ أيام مجانًا.</span>
+            <span class="choice-price">٧٩ ريال مرة وحدة لكل شاشة</span>
+            <span class="choice-cta">ادخل صفحة الكفو <bdi>GO</bdi> ←</span>
           </a>
         </div>
+
         <div class="compare-wrap">
           <table class="compare">
             <caption>الفرق باختصار</caption>
-            <thead><tr><th scope="col"></th><th scope="col">الكفو <bdi>Pro</bdi></th><th scope="col">الكفو <bdi>GO</bdi></th></tr></thead>
+            <thead>
+              <tr>
+                <th scope="col">الميزة</th>
+                <th scope="col">الكفو <bdi>Pro</bdi></th>
+                <th scope="col">الكفو <bdi>GO</bdi></th>
+              </tr>
+            </thead>
             <tbody>
-              <tr><th scope="row">الشاشة</th><td>شاشة <bdi>GAC GS8</bdi> الأصلية</td><td>أي شاشة أندرويد ٩ فأحدث (٦٤ بت)</td></tr>
+              <tr><th scope="row">الشاشة</th><td>شاشة <bdi>GAC GS8</bdi> الأصلية (٢٠٢٣ فأحدث)</td><td>أي شاشة أندرويد ٩ فأحدث (٦٤ بت)</td></tr>
               <tr><th scope="row">السعر</th><td>٩٩ ريال مرة وحدة لكل سيارة</td><td>٧٩ ريال مرة وحدة لكل شاشة</td></tr>
-              <tr><th scope="row">قبل الشراء</th><td>التطبيق مجاني، والباقة اختيارية</td><td>تجربة ٧ أيام مجانًا</td></tr>
+              <tr><th scope="row">قبل الشراء</th><td>التطبيق مجاني، وباقة <bdi>Pro</bdi> اختيارية</td><td>تجربة ٧ أيام مجانًا</td></tr>
               <tr><th scope="row">المكيّف والسيارة</th><td>نعم، حسب تجهيز السيارة</td><td>لا</td></tr>
               <tr><th scope="row">الإضافات</th><td>نعم، مع الباقة</td><td>نعم، بعد الشراء</td></tr>
-              <tr><th scope="row">متى؟</th><td>متوفر الآن</td><td>قريبًا</td></tr>
+              <tr><th scope="row">التوفر</th><td>متوفّر الآن</td><td>متوفّر الآن</td></tr>
             </tbody>
           </table>
         </div>
       </div>
     </section>
 
-    <section class="section" id="features" aria-labelledby="features-title">
-      <div class="wrap" id="app">
-        <div class="section-head">
-          <h2 id="features-title">تصفّح واجهة الكفو</h2>
-          <p>اختر الشاشة اللي تبي تشوفها.</p>
-        </div>
-        <div class="gallery">
-          <div class="gallery-menu" role="group" aria-label="اختر شاشة للمعاينة" hidden>
-            <button type="button" data-screen="home" aria-pressed="true">الرئيسية</button>
-            <button type="button" data-screen="adhan" aria-pressed="false">الأذان</button>
-            <button type="button" data-screen="split" aria-pressed="false">الشاشة المقسومة</button>
-            <button type="button" data-screen="transfer" aria-pressed="false">نقل الملفات</button>
-            <button type="button" data-screen="phone" aria-pressed="false">الهاتف</button>
-          </div>
-          <figure class="gallery-frame">
-            <img id="gallery-image" src="img/home.png" width="1280" height="720" alt="الشاشة الرئيسية في الكفو" loading="lazy" decoding="async">
-            <figcaption id="gallery-caption" aria-live="polite">الرئيسية · مواقيت الصلاة والقرآن وأدوات المكيّف في مكان واحد.</figcaption>
-          </figure>
-        </div>
-        <div class="feature-grid">
-          <article><h3>الصلاة والقرآن</h3><p>الوقت المتبقي للصلاة، الأذان والأذكار، تلاوات وبحث في السور ومفضلة.</p></article>
-          <article><h3>المكيّف والتحكم بالسيارة</h3><p>تحكّم بالحرارة والمروحة من واجهة الكفو. بعض وظائف السيارة تختلف حسب الشاشة والتجهيز.</p></article>
-          <article><h3>الهاتف والمساعد الصوتي</h3><p>جهات اتصال ومكالمات للهاتف المتصل. المساعد الصوتي اختياري ويتطلب إعداد مزوّد متوافق.</p></article>
-        </div>
-      </div>
-    </section>
-
-    <section class="section wrap" id="pro" aria-labelledby="pro-title">
-      <div class="pro-panel">
-        <div>
-          <p class="eyebrow">لسيارات <bdi>GAC GS8</bdi> فقط</p>
-          <h2 id="pro-title">الكفو <bdi>Pro</bdi></h2>
-          <p class="price"><strong>٩٩</strong> <span>ريال سعودي<br>دفعة واحدة لسيارة واحدة</span></p>
-          <a class="button primary" href="#buy">طريقة الشراء والتفعيل <span aria-hidden="true">←</span></a>
-        </div>
-        <ul class="pro-features">
-          <li><strong>قسّم الشاشة داخل الكفو</strong><span>مثل الخريطة مع مواقيت الصلاة أو المشغّل.</span></li>
-          <li><strong>أرسل وجهتك من الجوال</strong><span>شارك رابط خرائط Google وابدأ الملاحة من شاشة السيارة.</span></li>
-          <li><strong>انقل ملفاتك من الجوال</strong><span>شغّل الصوتيات والفيديوهات المحفوظة، أو استخدم صورة كخلفية. يظهر الفيديو أثناء الوقوف فقط.</span></li>
-          <li><strong>خصّص المظهر ووضع القيادة</strong><span>خيارات ألوان وخلفيات ومشهد الطريق والعدادات حسب تجهيز السيارة.</span></li>
-          <li><strong>الإضافات</strong><span>نزّل اللي تحتاجه من <a href="#addons">الإضافات</a>، واحذفه وقت ما تبي.</span></li>
-        </ul>
-      </div>
-    </section>
-
-    <section class="section wrap" id="go" aria-labelledby="go-title">
-      <div class="pro-panel go-panel">
-        <div>
-          <p class="eyebrow">لأي سيارة فيها شاشة أندرويد · متوفّر الآن</p>
-          <h2 id="go-title">الكفو <bdi>GO</bdi></h2>
-          <p class="price"><strong>٧٩</strong> <span>ريال سعودي<br>دفعة واحدة لشاشة واحدة</span></p>
-          <p class="go-note">جرّبه ٧ أيام مجانًا قبل ما تشتري. يحتاج أندرويد ٩ فأحدث (٦٤ بت).</p>
-        </div>
-        <ul class="pro-features">
-          <li><strong>الصلاة والقرآن</strong><span>مواقيت الصلاة والأذان والأذكار، وتلاوات القرآن.</span></li>
-          <li><strong>خرائط بدون نت</strong><span>خرائط السعودية والخليج مع تنبيهات ساهر.</span></li>
-          <li><strong>المشغّل وقسمة الشاشة</strong><span>شغّل ملفاتك، وقسّم الشاشة بين ميزتين.</span></li>
-          <li><strong>الجوال مع الشاشة</strong><span>ريموت من الجوال ونقل الملفات، وأوامر صوتية بالعربي.</span></li>
-          <li><strong>أربع واجهات</strong><span>اختر الشكل اللي يناسبك. ما فيه تحكم بالمكيّف أو أجهزة السيارة.</span></li>
-        </ul>
-      </div>
-    </section>
-
-    <section class="section tinted" id="addons" aria-labelledby="addons-title">
-      <div class="wrap updates">
-        <div class="section-head">
-          <p class="eyebrow">للشاشات المدفوعة</p>
-          <h2 id="addons-title">الإضافات</h2>
-          <p>الميزات الكبيرة صارت إضافات: تنزّل اللي تحتاجه بس، وتحذفه وترجع تنزّله وقت ما تبي. تشتغل بعد الشراء في <bdi>Pro</bdi> و<bdi>GO</bdi>.</p>
-        </div>
-        <ul class="changes">
-          <li><strong>الخرائط (١١٨ ميجا)</strong><span>الخرائط والملاحة بدون نت.</span></li>
-          <li><strong>الصوت دون إنترنت (٢٣ ميجا)</strong><span>الأوامر الصوتية بدون نت. نموذج الكلام تنزيل منفصل.</span></li>
-          <li><strong>الأدعية والأذكار المسموعة (١٧ ميجا)</strong><span>دعاء الركوب والسفر وأذكار الصباح والمساء.</span></li>
-          <li><strong>مشغّل الملفات (٥٣ ميجا)</strong><span>فيديو وصيغ أكثر في <bdi>Pro</bdi>.</span></li>
-          <li><strong>«الكفو تيوب» و«متصفح الكفو» (٩٠ ميجا) <small class="soon">جديد</small></strong><span>فيديو بدون إعلانات مع تنزيل، ومتصفح بحاجب إعلانات، بالشاشة كاملة أو داخل التقسيم.</span></li>
-        </ul>
-      </div>
-    </section>
-
-    <section class="section" id="updates" aria-labelledby="updates-title">
-      <div class="wrap updates">
-        <div class="section-head">
-          <p class="eyebrow">تحديثات التطبيق</p>
-          <h2 id="updates-title">وش الجديد في <bdi>2.6</bdi>؟</h2>
-          <a class="text-link" href="https://github.com/wedyanisal-dev/alkafu-releases/releases/tag/v2.6">تنزيل الإصدار وملاحظاته ↗</a>
-        </div>
-        <ul class="changes">
-          <li><strong>الكفو لكل السيارات</strong><span>الكفو <bdi>GO</bdi> لأي شاشة أندرويد، بتجربة ٧ أيام مجانًا.</span></li>
-          <li><strong>الكفو تيوب ومتصفح الكفو</strong><span>إضافة جديدة لمشتركي <bdi>Pro</bdi>: فيديو بدون إعلانات ومتصفح بحاجب إعلانات، وداخل التقسيم بعد.</span></li>
-          <li><strong>الإضافات</strong><span>الخرائط ومشغّل الملفات والصوت دون إنترنت والأدعية المسموعة تنزّلها وقت ما تحتاجها، فصار التطبيق أخف.</span></li>
-          <li><strong>ريموت الكفو</strong><span>تكتب من جوالك في المتصفح والبحث.</span></li>
-        </ul>
-      </div>
-    </section>
-
-    <section class="section tinted" id="download" aria-labelledby="download-title">
+    <section class="section" aria-labelledby="more-title">
       <div class="wrap">
-      <div class="section-head"><h2 id="download-title">حمّل الكفو</h2><p>تقدر تتصفح الموقع من الجوال أو الكمبيوتر. ملف <bdi>APK</bdi> مخصص لشاشة السيارة الأصلية المتوافقة.</p></div>
-      <div class="install-grid">
-        <article class="panel">
-          <h3>عندك الكفو على السيارة؟</h3>
-          <p>افتح إعدادات التطبيق على الشاشة وابحث عن التحديث. إذا تعذّر التحديث من داخل التطبيق، افتح صفحة الإصدار وتواصل معنا إذا احتجت مساعدة.</p>
-          <a class="text-link" href="https://github.com/wedyanisal-dev/alkafu-releases/releases/latest">صفحة آخر إصدار ↗</a>
-        </article>
-        <article class="panel">
-          <h3>أول مرة تثبّته؟</h3>
-          <p>الكفو مخصص لشاشة <bdi>GAC GS8</bdi> الأصلية من الجيل الثاني، موديل ٢٠٢٣ فأحدث. طريقة التثبيت وتوفّر بعض الوظائف تختلف حسب الشاشة؛ جرّب التطبيق المجاني قبل شراء <bdi>Pro</bdi>.</p>
-          <a class="button primary" href="https://github.com/wedyanisal-dev/alkafu-releases/releases/latest">تنزيل أحدث إصدار <span aria-hidden="true">↓</span></a>
-        </article>
-      </div>
-      <article class="panel go-download">
-        <h3>الكفو <bdi>GO</bdi> لباقي السيارات</h3>
-        <p>لأي شاشة أندرويد ٩ فأحدث (٦٤ بت). ثبّته وجرّبه ٧ أيام مجانًا قبل الشراء.</p>
-        <a class="button primary" href="https://github.com/wedyanisal-dev/alkafu-app-releases/releases/latest">تنزيل الكفو <bdi>GO</bdi> <span aria-hidden="true">↓</span></a>
-      </article>
-      <article class="panel go-download">
-        <h3>الكفو تيوب (فيديو + متصفح)</h3>
-        <p>لو ما نزل من «الإضافات»، حمّله من هنا وثبّته مباشرة. الإصدار 0.9.2.</p>
-        <a class="button primary" href="https://github.com/wedyanisal-dev/alkafu-app-releases/releases/download/kafutube-0.9.2/kafutube.apk">تنزيل الكفو تيوب <span aria-hidden="true">↓</span></a>
-      </article>
-      </div>
-    </section>
-
-    <section class="section activation" id="buy" aria-labelledby="buy-title">
-      <div class="wrap">
-        <div class="section-head"><h2 id="buy-title">كيف تدفع وتفعّل؟</h2><p><bdi>Pro</bdi> بـ٩٩ ريال و<bdi>GO</bdi> بـ٧٩ ريال، مرة وحدة لكل سيارة بتحويل بنكي. يبدأ الطلب من شاشة السيارة عشان يرتبط التفعيل بسيارتك.</p></div>
-        <button class="button secondary guide" type="button" id="guide-toggle" aria-pressed="false" aria-controls="purchase-steps guide-controls" hidden>امشِ معي خطوة بخطوة</button>
-        <ol class="steps" id="purchase-steps">
-          <li><h3>افتح الباقة</h3><p>من إعدادات الكفو افتح «باقة الكفو <bdi>Pro</bdi>»، أو «التجربة والشراء» في <bdi>GO</bdi>. يظهر رمزان على الشاشة.</p></li>
-          <li><h3>حوّل المبلغ</h3><p>امسح الرمز الأول بتطبيق البنك. إذا احتجت بيانات التحويل للنسخ، افتح الرمز الثاني بكاميرا الجوال.</p></li>
-          <li><h3>سجّل بياناتك</h3><p>امسح الرمز الثاني بكاميرا الجوال، واكتب اسمك ورقم جوالك، ثم اضغط «حفظ والمتابعة».</p></li>
-          <li><h3>أرسل طلب التفعيل</h3><p>اضغط «أرسل على واتساب» وأرسل الرسالة الجاهزة. بعد تأكيد وصول الحوالة يظهر التفعيل على شاشة السيارة وهي متصلة بالإنترنت.</p></li>
-        </ol>
-        <div class="actions guide-controls" id="guide-controls" hidden>
-          <button class="button secondary" type="button" id="guide-previous">السابق</button>
-          <button class="button primary" type="button" id="guide-next">التالي</button>
-          <p id="guide-count" role="status"></p>
+        <div class="section-head">
+          <h2 id="more-title">تحتاج شي ثاني؟</h2>
+          <p>كل قسم له صفحته المستقلة عشان توصل للي تبيه بسرعة.</p>
         </div>
-        <p class="abroad">ما تقدر تحوّل؟ (مثلاً ساكن برا السعودية) <a class="text-link" href="https://wa.me/966595203730?text=%D8%A3%D8%A8%D9%8A%20%D8%B1%D8%A7%D8%A8%D8%B7%20%D8%AF%D9%81%D8%B9">راسلنا على واتساب ونرسل لك رابط دفع ↗</a></p>
-        <div class="actions buy-links"><a class="text-link" href="#delivery">التسليم والتفعيل ←</a><a class="text-link" href="#refund">الإلغاء والاسترجاع ←</a><a class="text-link" href="#privacy">الخصوصية ←</a></div>
-      </div>
-    </section>
-
-    <section class="section wrap" id="help" aria-labelledby="help-title">
-      <div class="section-head"><h2 id="help-title">كيف نساعدك؟</h2><p>إجابات عن التثبيت والشراء، وقنوات للتواصل إذا احتجت مساعدة.</p></div>
-      <div class="help-grid">
-        <div class="disclosures">
-          <details><summary>هل أقدر أثبّت الكفو على جوالي؟</summary><p>تقدر تتصفح الموقع وتحمل الملف من الجوال أو الكمبيوتر. تثبيت التطبيق نفسه مخصص لشاشة السيارة المتوافقة. تستخدم جوالك لمسح رموز التفعيل وإرسال الوجهات أو الملفات.</p></details>
-          <details><summary>حوّلت وما ظهر التفعيل، وش أسوي؟</summary><p>تأكد أنك أرسلت الرسالة الجاهزة على واتساب وأن شاشة السيارة متصلة بالإنترنت. لو استمرت المشكلة راسلنا برقم مرجع الحوالة ومعرّف الشاشة.</p></details>
-          <details><summary>هل أقدر أنقل الباقة أو أعيد التفعيل بعد الفورمات؟</summary><p>الباقة لسيارة واحدة. إذا تغيّر معرّف الشاشة بعد إعادة ضبط المصنع، تواصل معنا بمرجع الحوالة عشان نتحقق من الشراء ونراجع إعادة التفعيل لنفس السيارة.</p></details>
-        </div>
-        <aside class="panel support" id="contact">
-          <h3>تواصل مع الكفو</h3>
-          <p>للدعم والشكاوى وطلبات الاسترجاع والخصوصية.</p>
-          <div id="support-options" hidden>
-            <label for="topic">وش موضوع رسالتك؟</label>
-            <select id="topic">
-              <option value="support">التثبيت أو التحديث</option>
-              <option value="activation">الحوالة والتفعيل</option>
-              <option value="refund">الإلغاء أو الاسترجاع</option>
-              <option value="privacy">طلب متعلق بالخصوصية</option>
-            </select>
-          </div>
-          <div class="actions">
-            <a class="button primary" id="support-whatsapp" href="https://wa.me/966595203730">واتساب ↗</a>
-            <a class="button secondary" id="support-email" href="mailto:Saleh.wed@icloud.com">البريد الإلكتروني</a>
-          </div>
-          <p class="contact-line"><a href="tel:+966595203730"><bdi>0595203730</bdi></a><a href="https://x.com/salehwedyani"><bdi>@salehwedyani</bdi></a></p>
-        </aside>
-      </div>
-    </section>
-
-    <section class="section tinted" id="policies" aria-labelledby="policies-title">
-      <div class="wrap policy-grid">
-        <div class="section-head"><h2 id="policies-title">السياسات</h2><p>اقرأ شروط الباقة وطريقة التسليم والاسترجاع قبل التحويل.</p></div>
-        <div class="disclosures">
-          <details id="delivery">
-            <summary>التسليم والتفعيل والفاتورة</summary>
-            <div class="details-body">
-              <p>الكفو <bdi>Pro</bdi> والكفو <bdi>GO</bdi> تفعيل رقمي لسيارة واحدة. بعد وصول الحوالة أو الدفع واستلام الطلب عبر واتساب، نطابق الحوالة ونفعّل الباقة لمعرّف الشاشة. تظهر الباقة عندما تتصل الشاشة بالإنترنت.</p>
-              <p>إذا توقّعنا تأخيرًا مؤثرًا في التفعيل نبلّغك عبر قناة التواصل المستخدمة للطلب. للتتبّع أو الإبلاغ عن مشكلة في التسليم، أرسل رقم مرجع الحوالة ومعرّف الشاشة إلى الدعم.</p>
-              <p>عند إتمام الشراء، يصلك تأكيد الشراء وفاتورته إلكترونيًا عبر قناة التواصل الخاصة بالطلب.</p>
+        <div class="hub-grid">
+          <article class="panel">
+            <h3>الإضافات والتحديثات</h3>
+            <p>الخرائط بدون نت، الصوت دون إنترنت، الأدعية المسموعة، مشغّل الملفات، والكفو تيوب.</p>
+            <a class="text-link" href="addons.html">تصفّح الإضافات ←</a>
+          </article>
+          <article class="panel">
+            <h3>الدفع والتفعيل</h3>
+            <p>خطوات التحويل البنكي والتفعيل على شاشة السيارة، ورابط الدفع لمن هم خارج السعودية.</p>
+            <a class="text-link" href="buy.html">طريقة الدفع والتفعيل ←</a>
+          </article>
+          <article class="panel">
+            <h3>المساعدة والسياسات</h3>
+            <p>الأسئلة الشائعة، التواصل المباشر على واتساب والبريد، وسياسات التسليم والاسترجاع والخصوصية.</p>
+            <div class="actions" style="margin-block-start:.9rem; gap:.5rem 1.2rem;">
+              <a class="text-link" style="margin-block-start:0;" href="help.html">المساعدة ←</a>
+              <a class="text-link" style="margin-block-start:0;" href="policies.html">السياسات ←</a>
             </div>
-          </details>
-          <details id="refund">
-            <summary>الإلغاء والاسترجاع</summary>
-            <div class="details-body">
-              <p>راسلنا كتابةً عبر واتساب أو البريد لطلب الإلغاء أو الإبلاغ عن عدم التفعيل أو الخلل أو التحويل المكرر. اذكر سبب الطلب إذا كان متعلقًا بمشكلة، وشارك رقم مرجع الحوالة ومعرّف الشاشة لتسهيل التحقق.</p>
-              <ul>
-                <li>يجوز فسخ العقد خلال سبعة أيام من تسلّم المنتج أو التعاقد على الخدمة، بحسب الحالة، متى انطبقت شروط الفسخ النظامية، ومنها عدم الاستخدام أو الاستفادة، مع مراعاة الاستثناءات المنصوص عليها.</li>
-                <li>إذا تأخر التفعيل أكثر من ١٥ يومًا من التعاقد أو تجاوز موعد التسليم المتفق عليه، بحسب الحالة، يحق لك الفسخ واسترداد ما دفعته وما يجيزه النظام من تكاليف التأخير، مع مراعاة أحكام القوة القاهرة.</li>
-                <li>إذا ثبت تحويل مكرر نرد مبلغ التحويل الزائد. وإذا تعذّر تفعيل الباقة أو إصلاح خلل يمنعك من الاستفادة منها على شاشة متوافقة، نراجع الطلب وفق حقوقك النظامية ونعيد المبلغ المستحق.</li>
-              </ul>
-              <p>نرد المبالغ المستحقة بحوالة بنكية وفق المدد النظامية، من دون رسوم إضافية على الاسترداد. وإذا استُرد سعر الباقة نتيجة فسخ الشراء، يُلغى تفعيلها على السيارة.</p>
-              <p><a href="https://mc.gov.sa/ar/ecc/pages/default.aspx">نظام التجارة الإلكترونية ولائحته التنفيذية ↗</a> · <a href="https://mc.gov.sa/ar/eservices/Pages/ServiceDetails.aspx?sID=55">تقديم بلاغ تجاري ↗</a></p>
-            </div>
-          </details>
-          <details id="privacy">
-            <summary>الخصوصية والبيانات</summary>
-            <div class="details-body">
-              <p>الكفو، بإدارة صالح الودياني، مسؤول عن بيانات التفعيل والدعم. نستخدم معرّف شاشة السيارة وحالة التفعيل لإظهار الباقة واستعادتها. الاسم والجوال مطلوبان عند تقديم طلب التفعيل لمطابقة الطلب والتواصل بشأنه. تُعالج هذه البيانات لتنفيذ طلب الشراء والدعم المرتبط به، وتُستخدم بيانات الحوالة اللازمة للمطابقة أو الاسترجاع. بيانات الدخول للبنك ورموز التحقق تبقى في تطبيق البنك.</p>
-              <p>يعمل موقع الكفو العام عبر GitHub Pages، وتُحفظ بيانات التفعيل في قاعدة بيانات خدمة التفعيل لدى Cloudflare. عند اختيار واتساب أو البريد تُعالج المراسلات عند مزوّد القناة، وقد تُعالج بعض البيانات خارج المملكة بحسب الخدمة. ميزات الخرائط والمساعد الصوتي الاختيارية قد ترسل بيانات لازمة لتنفيذ طلبك إلى مزوّد الميزة عند استخدامها.</p>
-              <p>يُحتفظ بسجل التفعيل لدعم تفعيل السيارة واستعادته. وتُحفظ بيانات الطلبات والمراسلات حسب الحاجة لمعالجة الطلب أو الشكوى، ثم يُجرى إتلافها وفق الضوابط النظامية، مع مراعاة أي التزام نظامي بالحفظ. يمكنك طلب العلم بالمعالجة أو الوصول إلى بياناتك والحصول على نسخة منها أو تصحيحها أو إتلافها، وسحب الموافقة حيث تكون أساس المعالجة، وفق الضوابط النظامية.</p>
-              <p>لطلب ممارسة حقوقك راسل <a href="mailto:Saleh.wed@icloud.com"><bdi>Saleh.wed@icloud.com</bdi></a>. يمكنك تقديم شكوى للجهة المختصة عبر <a href="https://dgp.sdaia.gov.sa/wps/portal/pdp/home">منصة حوكمة البيانات الوطنية ↗</a>.</p>
-            </div>
-          </details>
-          <details id="terms">
-            <summary id="store">شروط الاستخدام وبيانات المتجر</summary>
-            <div class="details-body">
-              <p>الكفو <bdi>Pro</bdi> لشاشات <bdi>GAC GS8</bdi> المتوافقة بسعر ٩٩ ريالًا، والكفو <bdi>GO</bdi> لشاشات أندرويد بسعر ٧٩ ريالًا، لسيارة واحدة وبدفعة واحدة. الإضافات تشتغل للشاشات المدفوعة فقط. راجع توافق شاشتك بالتطبيق المجاني أو بفترة التجربة، واستخدم ميزات الشاشة بما يراعي السلامة وأنظمة المرور. تسري الأنظمة المعمول بها في المملكة العربية السعودية.</p>
-              <dl class="store"><dt>اسم المتجر</dt><dd>الكفو</dd><dt>صاحب المتجر</dt><dd>صالح الودياني</dd><dt>وثيقة العمل الحر</dt><dd><bdi>FL-375521698</bdi></dd><dt>العنوان</dt><dd>المدينة المنورة، المملكة العربية السعودية</dd><dt>التواصل</dt><dd><a href="#contact">البريد وواتساب والجوال</a></dd></dl>
-            </div>
-          </details>
+          </article>
         </div>
       </div>
     </section>
   </main>
-  <footer class="wrap footer">
-    <a class="brand" href="#top"><img src="img/logo.png" width="32" height="32" alt=""><span>الكفو <bdi>OS</bdi></span></a>
-    <p>تطبيق مستقل لشاشة السيارة · © ٢٠٢٦ الكفو</p>
-    <a class="text-link" href="#top">أعلى الصفحة ↑</a>
+
+  <footer class="site-footer">
+    <div class="wrap footer">
+      <a class="brand" href="index.html"><img src="img/logo.png" width="32" height="32" alt=""><span>الكفو</span></a>
+      <div class="footer-nav" aria-label="روابط التذييل">
+        <a href="pro.html">الكفو <bdi>Pro</bdi></a>
+        <a href="go.html">الكفو <bdi>GO</bdi></a>
+        <a href="addons.html">الإضافات</a>
+        <a href="buy.html">الدفع والتفعيل</a>
+        <a href="help.html">المساعدة</a>
+        <a href="policies.html">السياسات وبيانات المتجر</a>
+      </div>
+      <p>تطبيق مستقل لشاشة السيارة · © ٢٠٢٦ الكفو</p>
+    </div>
   </footer>
 </body>
 </html>
